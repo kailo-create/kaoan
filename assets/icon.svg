@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="靠岸">
+  <rect width="512" height="512" rx="112" fill="#0f5c55"/>
+  <g transform="translate(56 56) scale(3.333)">
+    <path d="M18 82 A42 42 0 0 1 102 82" fill="none" stroke="#f2a04f" stroke-width="5" stroke-linecap="round" opacity="0.4"/>
+    <path d="M30 82 A30 30 0 0 1 90 82" fill="none" stroke="#f2a04f" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+    <path d="M42 82 A18 18 0 0 1 78 82 Z" fill="#f2a04f"/>
+    <line x1="10" y1="84" x2="110" y2="84" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>
